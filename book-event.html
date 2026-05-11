@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Event | The Lemon Bowl</title>
+  <meta
+    name="description"
+    content="Book The Lemon Bowl for ready-to-serve platters, grazing tables, and bespoke catering in Gurugram and Delhi NCR."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-page="book">
+  <div class="site-wrap">
+    <header class="site-header">
+      <div class="page-shell header-shell">
+        <a class="brand" href="index.html" aria-label="The Lemon Bowl home">
+          <img class="brand-mark" src="assets/the-lemon-bowl-logo.png" alt="The Lemon Bowl logo">
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a data-nav="home" href="index.html">Home</a>
+          <a data-nav="about" href="about.html">About</a>
+          <a data-nav="menu" href="menu.html">Menu</a>
+          <a data-nav="catering" href="catering.html">Catering</a>
+          <a data-nav="gallery" href="gallery.html">Gallery</a>
+          <a data-nav="contact" href="contact.html">Contact</a>
+          <a data-nav="book" class="button button-primary button-nav" href="book-event.html">Book Event</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero page-hero-inner">
+        <div class="page-shell hero-grid hero-grid-inner">
+          <div data-reveal>
+            <p class="eyebrow">Online ordering & bookings</p>
+            <h1>Build your event brief and open it directly in WhatsApp.</h1>
+            <p class="hero-text">
+              This booking page is designed to make the first conversation easy. Fill in the details below and the site will
+              prepare a polished WhatsApp draft to send to The Lemon Bowl.
+            </p>
+          </div>
+          <div class="stacked-cards" data-reveal>
+            <article class="glass-card detail-card">
+              <h3>Best for</h3>
+              <p>Home gatherings, office lunches, festive hosting, graze tables, and luxury catering enquiries.</p>
+            </article>
+            <article class="glass-card detail-card">
+              <h3>Recommended lead time</h3>
+              <p>24 hours minimum, 48 hours for weekends and festival periods.</p>
+            </article>
+            <article class="glass-card detail-card">
+              <h3>No data stored</h3>
+              <p>This concept form only drafts a message for WhatsApp and does not store booking data locally.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="page-shell booking-layout">
+          <form class="booking-form glass-card" data-booking-form data-reveal>
+            <div class="form-grid">
+              <label class="form-field">
+                <span>Name</span>
+                <input type="text" name="name" placeholder="Your full name" required>
+              </label>
+              <label class="form-field">
+                <span>Phone</span>
+                <input type="tel" name="phone" placeholder="+91" required>
+              </label>
+              <label class="form-field">
+                <span>Email</span>
+                <input type="email" name="email" placeholder="you@example.com">
+              </label>
+              <label class="form-field">
+                <span>Event date</span>
+                <input type="date" name="date" data-min-date required>
+              </label>
+              <label class="form-field">
+                <span>Event type</span>
+                <select name="eventType" required>
+                  <option value="">Select an option</option>
+                  <option>House party</option>
+                  <option>Festive hosting</option>
+                  <option>Corporate lunch</option>
+                  <option>Birthday celebration</option>
+                  <option>Grazing table setup</option>
+                  <option>Full catering event</option>
+                </select>
+              </label>
+              <label class="form-field">
+                <span>Guest count</span>
+                <input type="number" name="guests" min="1" placeholder="Number of guests" required>
+              </label>
+              <label class="form-field">
+                <span>Service needed</span>
+                <select name="service" required>
+                  <option value="">Select service</option>
+                  <option>Ready-to-serve platters</option>
+                  <option>Grazing table</option>
+                  <option>Custom catering</option>
+                  <option>Festive gifting</option>
+                </select>
+              </label>
+              <label class="form-field">
+                <span>Venue area</span>
+                <input type="text" name="venue" placeholder="Gurugram / Delhi NCR area">
+              </label>
+              <label class="form-field form-field-full">
+                <span>Cuisine preferences</span>
+                <input type="text" name="cuisines" placeholder="Indian mains, chaat, Lebanese, Thai, Mexican, desserts...">
+              </label>
+              <label class="form-field form-field-full">
+                <span>Event brief</span>
+                <textarea name="brief" rows="6" placeholder="Tell us about the mood, menu wishes, dietary notes, or special setup needs."></textarea>
+              </label>
+            </div>
+
+            <div class="form-actions">
+              <button class="button button-primary" type="submit">Open WhatsApp Booking Draft</button>
+              <p class="form-note">You will be redirected to WhatsApp with your enquiry pre-filled for The Lemon Bowl.</p>
+              <p class="form-status" aria-live="polite"></p>
+            </div>
+          </form>
+
+          <aside class="booking-sidebar">
+            <article class="glass-card detail-card" data-reveal>
+              <h3>Most-booked menu notes</h3>
+              <ul class="feature-list">
+                <li>Chaat platters with visual variety</li>
+                <li>Ready-to-serve starters for intimate tables</li>
+                <li>Global plus Indian mixed menus</li>
+                <li>Festive desserts and gifting add-ons</li>
+              </ul>
+            </article>
+            <article class="glass-card detail-card" data-reveal>
+              <h3>Primary contact lines</h3>
+              <p><a href="tel:+919711971606">+91 97119 71606</a></p>
+              <p><a href="tel:+918800023397">+91 88000 23397</a></p>
+            </article>
+            <article class="glass-card detail-card" data-reveal>
+              <h3>Need inspiration first?</h3>
+              <p>Browse the menu and gallery pages before sending the booking brief.</p>
+              <div class="button-row">
+                <a class="button button-secondary" href="menu.html">View Menu</a>
+                <a class="button button-link" href="gallery.html">See Gallery</a>
+              </div>
+            </article>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-shell footer-shell">
+        <div>
+          <a class="brand brand-footer" href="index.html">
+            <img class="brand-mark" src="assets/the-lemon-bowl-logo.png" alt="The Lemon Bowl logo">
+          </a>
+        </div>
+        <div class="footer-links">
+          <a href="menu.html">Menu</a>
+          <a href="contact.html">Contact</a>
+          <a href="https://linktr.ee/the.lemonbowl" target="_blank" rel="noreferrer">Order Now</a>
+          <a href="https://www.instagram.com/the.lemonbowl/" target="_blank" rel="noreferrer">Instagram</a>
+        </div>
+        <div class="footer-copy">
+          <p>Gurugram, Haryana • Delivering across Delhi NCR</p>
+          <p>© <span data-year></span> The Lemon Bowl concept website</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

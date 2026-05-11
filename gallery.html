@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | The Lemon Bowl</title>
+  <meta
+    name="description"
+    content="Browse The Lemon Bowl's visual world of premium platters, grazing tables, elegant event setups, and luxury food styling."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-page="gallery">
+  <div class="site-wrap">
+    <header class="site-header">
+      <div class="page-shell header-shell">
+        <a class="brand" href="index.html" aria-label="The Lemon Bowl home">
+          <img class="brand-mark" src="assets/the-lemon-bowl-logo.png" alt="The Lemon Bowl logo">
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a data-nav="home" href="index.html">Home</a>
+          <a data-nav="about" href="about.html">About</a>
+          <a data-nav="menu" href="menu.html">Menu</a>
+          <a data-nav="catering" href="catering.html">Catering</a>
+          <a data-nav="gallery" href="gallery.html">Gallery</a>
+          <a data-nav="contact" href="contact.html">Contact</a>
+          <a data-nav="book" class="button button-primary button-nav" href="book-event.html">Book Event</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero page-hero-inner">
+        <div class="page-shell hero-grid hero-grid-inner">
+          <div data-reveal>
+            <p class="eyebrow">Visual gallery</p>
+            <h1>Every gallery image now comes directly from your local asset collection.</h1>
+            <p class="hero-text">
+              This gallery now uses the full set from `assets/PICTURES`, turning the page into a true visual catalog of The
+              Lemon Bowl's platters, chaat stations, kebab spreads, bhog tables, and celebration-ready serving ideas.
+            </p>
+          </div>
+          <div
+            class="photo-card photo-card-medium"
+            data-reveal
+            style="--photo: url('assets/PICTURES/Cheese Board_.jpg');"
+          >
+            <div class="photo-card-badge">Tap any image to open a larger local preview</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="page-shell">
+          <div class="gallery-masonry">
+            <button class="gallery-tile gallery-tile-tall" type="button" data-lightbox data-title="Amritsar ki Gali se" data-image="assets/PICTURES/Amritsar ki Gali se_.jpg" style="--photo: url('assets/PICTURES/Amritsar ki Gali se_.jpg');" data-reveal><span>Amritsar ki Gali se</span></button>
+            <button class="gallery-tile" type="button" data-lightbox data-title="Bhel Puri" data-image="assets/PICTURES/Bhel Puri.jpg" style="--photo: url('assets/PICTURES/Bhel Puri.jpg');" data-reveal><span>Bhel Puri</span></button>
+            <button class="gallery-tile" type="button" data-lightbox data-title="Chaat ka Thela" data-image="assets/PICTURES/Chaat ka Thela_.jpg" style="--photo: url('assets/PICTURES/Chaat ka Thela_.jpg');" data-reveal><span>Chaat ka Thela</span></button>
+            <button class="gallery-tile gallery-tile-wide" type="button" data-lightbox data-title="Cheese Board" data-image="assets/PICTURES/Cheese Board_.jpg" style="--photo: url('assets/PICTURES/Cheese Board_.jpg');" data-reveal><span>Cheese Board</span></button>
+            <button class="gallery-tile" type="button" data-lightbox data-title="Dahi Bhalla Papdi" data-image="assets/PICTURES/Dahi Bhalla Papdi_.jpg" style="--photo: url('assets/PICTURES/Dahi Bhalla Papdi_.jpg');" data-reveal><span>Dahi Bhalla Papdi</span></button>
+            <button class="gallery-tile gallery-tile-tall" type="button" data-lightbox data-title="Dal Pakwan" data-image="assets/PICTURES/Dal Pakwan_.jpg" style="--photo: url('assets/PICTURES/Dal Pakwan_.jpg');" data-reveal><span>Dal Pakwan</span></button>
+            <button class="gallery-tile" type="button" data-lightbox data-title="Golgappa Station" data-image="assets/PICTURES/Golgappa Station.jpg" style="--photo: url('assets/PICTURES/Golgappa Station.jpg');" data-reveal><span>Golgappa Station</span></button>
+            <button class="gallery-tile" type="button" data-lightbox data-title="Handi Matra Kulcha" data-image="assets/PICTURES/Handi Matra Kulcha.jpg" style="--photo: url('assets/PICTURES/Handi Matra Kulcha.jpg');" data-reveal><span>Handi Matra Kulcha</span></button>
+            <button class="gallery-tile" type="button" data-lightbox data-title="Signature Spread" data-image="assets/PICTURES/IMG20231221163338.jpg" style="--photo: url('assets/PICTURES/IMG20231221163338.jpg');" data-reveal><span>Signature Spread</span></button>
+            <button class="gallery-tile" type="button" data-lightbox data-title="Jhal Muri" data-image="assets/PICTURES/Jhal Muri_.jpg" style="--photo: url('assets/PICTURES/Jhal Muri_.jpg');" data-reveal><span>Jhal Muri</span></button>
+            <button class="gallery-tile gallery-tile-wide" type="button" data-lightbox data-title="Kabab Platter" data-image="assets/PICTURES/Kabab Platter.jpg" style="--photo: url('assets/PICTURES/Kabab Platter.jpg');" data-reveal><span>Kabab Platter</span></button>
+            <button class="gallery-tile" type="button" data-lightbox data-title="Kabab Rang Tarang" data-image="assets/PICTURES/Kabab Rang Tarang_.jpg" style="--photo: url('assets/PICTURES/Kabab Rang Tarang_.jpg');" data-reveal><span>Kabab Rang Tarang</span></button>
+            <button class="gallery-tile" type="button" data-lightbox data-title="Khasta Kachori Aloo Ki Sabzi" data-image="assets/PICTURES/Khasta Kachori Aloo Ki Sabzi.jpg" style="--photo: url('assets/PICTURES/Khasta Kachori Aloo Ki Sabzi.jpg');" data-reveal><span>Khasta Kachori Aloo Ki Sabzi</span></button>
+            <button class="gallery-tile gallery-tile-tall" type="button" data-lightbox data-title="Kolkata Club Kachori Aloo ki Sabzi" data-image="assets/PICTURES/Kolkata Club Kachori Aloo ki Sabzi.jpg" style="--photo: url('assets/PICTURES/Kolkata Club Kachori Aloo ki Sabzi.jpg');" data-reveal><span>Kolkata Club Kachori Aloo ki Sabzi</span></button>
+            <button class="gallery-tile" type="button" data-lightbox data-title="Marwari Bhog" data-image="assets/PICTURES/Marwari Bhog.jpg" style="--photo: url('assets/PICTURES/Marwari Bhog.jpg');" data-reveal><span>Marwari Bhog</span></button>
+            <button class="gallery-tile" type="button" data-lightbox data-title="Moradabadi Dal and Biscotti" data-image="assets/PICTURES/Moradabadi Dal and Biscotti_.jpg" style="--photo: url('assets/PICTURES/Moradabadi Dal and Biscotti_.jpg');" data-reveal><span>Moradabadi Dal and Biscotti</span></button>
+            <button class="gallery-tile gallery-tile-wide" type="button" data-lightbox data-title="Mughali Darbar" data-image="assets/PICTURES/Mughali Darbar_.jpg" style="--photo: url('assets/PICTURES/Mughali Darbar_.jpg');" data-reveal><span>Mughali Darbar</span></button>
+            <button class="gallery-tile" type="button" data-lightbox data-title="Nashte ka Chaak" data-image="assets/PICTURES/Nashte ka Chaak_.jpg" style="--photo: url('assets/PICTURES/Nashte ka Chaak_.jpg');" data-reveal><span>Nashte ka Chaak</span></button>
+            <button class="gallery-tile" type="button" data-lightbox data-title="Pao Bhaji Fondue" data-image="assets/PICTURES/Pao Bhaji Fondue.jpg" style="--photo: url('assets/PICTURES/Pao Bhaji Fondue.jpg');" data-reveal><span>Pao Bhaji Fondue</span></button>
+            <button class="gallery-tile" type="button" data-lightbox data-title="Raj Kachori" data-image="assets/PICTURES/Raj Kachori.jpg" style="--photo: url('assets/PICTURES/Raj Kachori.jpg');" data-reveal><span>Raj Kachori</span></button>
+            <button class="gallery-tile gallery-tile-tall" type="button" data-lightbox data-title="Rajasthani Bhog" data-image="assets/PICTURES/Rajasthani Bhog.jpg" style="--photo: url('assets/PICTURES/Rajasthani Bhog.jpg');" data-reveal><span>Rajasthani Bhog</span></button>
+            <button class="gallery-tile" type="button" data-lightbox data-title="Ram Laddu" data-image="assets/PICTURES/Ram Laddu_.jpg" style="--photo: url('assets/PICTURES/Ram Laddu_.jpg');" data-reveal><span>Ram Laddu</span></button>
+            <button class="gallery-tile gallery-tile-wide" type="button" data-lightbox data-title="Taco Board" data-image="assets/PICTURES/Taco Board_.jpg" style="--photo: url('assets/PICTURES/Taco Board_.jpg');" data-reveal><span>Taco Board</span></button>
+            <button class="gallery-tile" type="button" data-lightbox data-title="Vada Pao" data-image="assets/PICTURES/Vada Pao_.jpg" style="--photo: url('assets/PICTURES/Vada Pao_.jpg');" data-reveal><span>Vada Pao</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section dark-band">
+        <div class="page-shell">
+          <div class="cta-band dark-card" data-reveal>
+            <div>
+              <p class="eyebrow">Stay close to the latest drops</p>
+              <h2>Instagram is where the newest platters and festive releases show up first.</h2>
+              <p>Follow the official profile for current plating ideas, seasonal specials, and fresh event visuals.</p>
+            </div>
+            <div class="cta-actions">
+              <a class="button button-primary" href="https://www.instagram.com/the.lemonbowl/" target="_blank" rel="noreferrer">Open Instagram</a>
+              <a class="button button-secondary" href="book-event.html">Book a Similar Setup</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-shell footer-shell">
+        <div>
+          <a class="brand brand-footer" href="index.html">
+            <img class="brand-mark" src="assets/the-lemon-bowl-logo.png" alt="The Lemon Bowl logo">
+          </a>
+        </div>
+        <div class="footer-links">
+          <a href="menu.html">Menu</a>
+          <a href="catering.html">Catering</a>
+          <a href="contact.html">Contact</a>
+          <a href="https://www.instagram.com/the.lemonbowl/" target="_blank" rel="noreferrer">Instagram</a>
+        </div>
+        <div class="footer-copy">
+          <p>Gurugram, Haryana &bull; Delivering across Delhi NCR</p>
+          <p>&copy; <span data-year></span> The Lemon Bowl concept website</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

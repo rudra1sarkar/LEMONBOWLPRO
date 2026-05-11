@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | The Lemon Bowl</title>
+  <meta
+    name="description"
+    content="Explore The Lemon Bowl's detailed chaat and appetizers menu, arranged by category with prices and serving details for easier browsing and booking."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-page="menu">
+  <div class="site-wrap">
+    <header class="site-header">
+      <div class="page-shell header-shell">
+        <a class="brand" href="index.html" aria-label="The Lemon Bowl home">
+          <img class="brand-mark" src="assets/the-lemon-bowl-logo.png" alt="The Lemon Bowl logo">
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a data-nav="home" href="index.html">Home</a>
+          <a data-nav="about" href="about.html">About</a>
+          <a data-nav="menu" href="menu.html">Menu</a>
+          <a data-nav="catering" href="catering.html">Catering</a>
+          <a data-nav="gallery" href="gallery.html">Gallery</a>
+          <a data-nav="contact" href="contact.html">Contact</a>
+          <a data-nav="book" class="button button-primary button-nav" href="book-event.html">Book Event</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero page-hero-inner">
+        <div class="page-shell hero-grid hero-grid-inner">
+          <div data-reveal>
+            <p class="eyebrow">Detailed menu</p>
+            <h1>Every section arranged in a cleaner, richer order for easier browsing.</h1>
+            <p class="hero-text">
+              Browse the detailed menu in a premium catalog format: classic chaat, city-style favorites, jars, fusion bites,
+              Indian appetizers, and global small plates, all grouped carefully with price and serving details.
+            </p>
+          </div>
+          <div
+            class="photo-card photo-card-medium"
+            data-reveal
+            style="--photo: url('assets/PICTURES/Chaat ka Thela_.jpg');"
+          >
+            <div class="photo-card-badge">Detailed catalog with exact item order, pricing, and serving notes</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="page-shell" data-filter-root>
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">Menu explorer</p>
+            <h2 class="section-title">Grouped to feel elegant, easy to scan, and genuinely useful while ordering.</h2>
+            <p class="menu-helper-copy">
+              The sections below follow the menu in a clearer hierarchy so hosts can move naturally from chaat classics to fusion
+              formats and then into Indian and global appetizer selections.
+            </p>
+          </div>
+
+          <div class="chip-row" data-reveal>
+            <button class="chip is-active" type="button" data-filter="all">All</button>
+            <button class="chip" type="button" data-filter="chaat">Chaat Menu</button>
+            <button class="chip" type="button" data-filter="fusion">Fusion Chaat</button>
+            <button class="chip" type="button" data-filter="indian-apps">Indian Appetizers</button>
+            <button class="chip" type="button" data-filter="global-apps">Global Appetizers</button>
+          </div>
+
+          <div class="menu-jump-grid" data-reveal>
+            <a class="chip chip-link" href="#khomcha">Khomcha</a>
+            <a class="chip chip-link" href="#chaat-thela">Chaat Ka Thela</a>
+            <a class="chip chip-link" href="#kolkata-chaat">Kolkata Se Chaat</a>
+            <a class="chip chip-link" href="#mumbai-chaat">Mumbai Se Chaat</a>
+            <a class="chip chip-link" href="#fusion-chaat">Fusion Chaat</a>
+            <a class="chip chip-link" href="#indian-appetizers">Indian Appetizers</a>
+            <a class="chip chip-link" href="#kababs">Kababs</a>
+            <a class="chip chip-link" href="#mexican">Mexican</a>
+            <a class="chip chip-link" href="#asian">Asian</a>
+            <a class="chip chip-link" href="#italian">Italian</a>
+          </div>
+
+          <div class="menu-catalog">
+            <section class="menu-collection" data-category="chaat" data-reveal>
+              <div class="menu-collection-head glass-card">
+                <div>
+                  <p class="eyebrow">Chaat Menu</p>
+                  <h2 class="menu-collection-title">Street-style classics, city specialties, jars, and golgappa moments.</h2>
+                </div>
+                <div>
+                  <span class="menu-collection-badge">39 core chaat-led choices</span>
+                  <p class="menu-collection-copy">
+                    Start with the most traditional khomcha-style plates, then move into tasting platters, city-specific chaat,
+                    jars, and interactive golgappa service.
+                  </p>
+                </div>
+              </div>
+
+              <div class="menu-stack">
+                <article class="menu-table-card glass-card" id="khomcha">
+                  <div class="menu-table-head">
+                    <div>
+                      <span class="menu-category-label">Khomcha</span>
+                      <h3>Classic regional chaat signatures</h3>
+                    </div>
+                    <p>Traditional favorites arranged exactly in the order shared, with a clean table layout for fast decision-making.</p>
+                  </div>
+                  <div class="menu-table">
+                    <div class="menu-table-row menu-table-row-head">
+                      <div>Item</div>
+                      <div>Price</div>
+                      <div>Details</div>
+                    </div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Dilli se Matra Kachori</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">6 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Indore se Dal Pakwan</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">6 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Khasta Kachori &amp; Aloo ki Sabzi</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">6 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Handi Matra Kulcha</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">6 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Moradabadi Dal &amp; Biscotti</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">6 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Samosa &amp; Chole</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">6 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Ragda with Mini Samosa, Kachori &amp; Pattice</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">6 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Raj Kachori</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">6 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Palak Patta Chaat</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">12 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Dal Bom</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Bhutte Ka Kees</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">Serves 4-8</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Banaras se Tamatar ki Chaat</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">Serves 6-8</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Dahi Bhalla</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Dilli se Ram Laddu</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">16 pcs Laddu &amp; 8 pcs Mirch</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Kutchi Dabeli</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Samosa with Chutney</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Surat se Surti Sev Khamani</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">Serves 4-8</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Jodhpur se Mirchi Vada</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">16 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Aloo Chaat</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Shakarkandi Chaat</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">Serves 4-8</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Lucknowi Matar ki Tikki</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                  </div>
+                </article>
+
+                <article class="menu-table-card glass-card" id="chaat-thela">
+                  <div class="menu-table-head">
+                    <div>
+                      <span class="menu-category-label">Chaat Ka Thela</span>
+                      <h3>A mixed-format tasting spread</h3>
+                    </div>
+                    <p>Built for variety in a single order and especially good for gatherings where guests want many flavors together.</p>
+                  </div>
+                  <div class="menu-table">
+                    <div class="menu-table-row menu-table-row-head">
+                      <div>Item</div>
+                      <div>Price</div>
+                      <div>Details</div>
+                    </div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Golgappa, Khasta Kachori Aloo Sabzi, Dahi Bhalla, Vada Pav, Shakarkandi Chaat, Surti Sev Khamani, Masala Shikanji</strong></div><div class="menu-price" data-label="Price">₹5100</div><div class="menu-detail" data-label="Details">Serves 6</div></div>
+                  </div>
+                </article>
+
+                <article class="menu-table-card glass-card" id="kolkata-chaat">
+                  <div class="menu-table-head">
+                    <div>
+                      <span class="menu-category-label">Kolkata Se Chaat</span>
+                      <h3>Calcutta-inspired street favorites</h3>
+                    </div>
+                    <p>A short, sharp section with city character, from club kachori to crunchy muri-led bowls.</p>
+                  </div>
+                  <div class="menu-table">
+                    <div class="menu-table-row menu-table-row-head">
+                      <div>Item</div>
+                      <div>Price</div>
+                      <div>Details</div>
+                    </div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Club Kachori Aloo Sabzi</strong></div><div class="menu-price" data-label="Price">₹1500</div><div class="menu-detail" data-label="Details">30 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Jhal Muri</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">Serves 4-8</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Churmur Chaat</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">Serves 4-8</div></div>
+                  </div>
+                </article>
+
+                <article class="menu-table-card glass-card" id="mumbai-chaat">
+                  <div class="menu-table-head">
+                    <div>
+                      <span class="menu-category-label">Mumbai Se Chaat</span>
+                      <h3>Bombay-style snack comfort</h3>
+                    </div>
+                    <p>Handheld street bites and sharable favorites that sit beautifully in party or brunch spreads.</p>
+                  </div>
+                  <div class="menu-table">
+                    <div class="menu-table-row menu-table-row-head">
+                      <div>Item</div>
+                      <div>Price</div>
+                      <div>Details</div>
+                    </div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Mini Dabeli</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Mini Vada Pav</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Vada Pav</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Bhel Puri</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">Serves 6-8</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Sev Puri</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">Serves 6-8</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Pav Bhaji</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">6 pavs</div></div>
+                  </div>
+                </article>
+
+                <article class="menu-table-card glass-card" id="khomcha-jars">
+                  <div class="menu-table-head">
+                    <div>
+                      <span class="menu-category-label">Khomcha in Jars</span>
+                      <h3>Portable jar servings</h3>
+                    </div>
+                    <p>Neat, premium, portioned formats that work especially well for events and styled table setups.</p>
+                  </div>
+                  <div class="menu-table">
+                    <div class="menu-table-row menu-table-row-head">
+                      <div>Item</div>
+                      <div>Price</div>
+                      <div>Details</div>
+                    </div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Surti Sev Khamani Jars</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">6 jars</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Dahi Bhalla Jars</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">6 jars</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Sabudana Chaat in Jars</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">6 jars</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Pav Bhaji Jars</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">6 jars</div></div>
+                  </div>
+                </article>
+
+                <article class="menu-table-card glass-card" id="golgappas-puchkas">
+                  <div class="menu-table-head">
+                    <div>
+                      <span class="menu-category-label">Golgappas &amp; Puchkas</span>
+                      <h3>Crisp sharers and station-style service</h3>
+                    </div>
+                    <p>A high-energy section for interactive hosting, especially when the host wants visual movement and variety.</p>
+                  </div>
+                  <div class="menu-table">
+                    <div class="menu-table-row menu-table-row-head">
+                      <div>Item</div>
+                      <div>Price</div>
+                      <div>Details</div>
+                    </div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Golgappa</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">30 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Kolkata Puchka</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">30 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Ragda Pani Puri</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">30 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Golgappa Station</strong></div><div class="menu-price" data-label="Price">₹2500</div><div class="menu-detail" data-label="Details">60 golgappas</div></div>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <section class="menu-collection" data-category="fusion" data-reveal>
+              <div class="menu-collection-head glass-card">
+                <div>
+                  <p class="eyebrow">Fusion Chaat</p>
+                  <h2 class="menu-collection-title">Playful, DIY, and conversation-starting crossover bites.</h2>
+                </div>
+                <div>
+                  <span class="menu-collection-badge">11 creative builds</span>
+                  <p class="menu-collection-copy">
+                    This section is where the menu turns bolder and more modern, mixing chaat energy with Mexican, Thai, avocado,
+                    ravioli, tart, and taco-led formats.
+                  </p>
+                </div>
+              </div>
+
+              <div class="menu-stack">
+                <article class="menu-table-card glass-card" id="fusion-chaat">
+                  <div class="menu-table-head">
+                    <div>
+                      <span class="menu-category-label">Fusion Chaat</span>
+                      <h3>DIY builds and signature mashups</h3>
+                    </div>
+                    <p>Ordered exactly as shared, moving from lighter DIY formats into richer plated signatures.</p>
+                  </div>
+                  <div class="menu-table">
+                    <div class="menu-table-row menu-table-row-head">
+                      <div>Item</div>
+                      <div>Price</div>
+                      <div>Details</div>
+                    </div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Lotus Stem Bhel DIY</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">Serves 6-8</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Bhel Puri Tarts DIY</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Chaat Cornetts DIY</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">12 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Pineapple Bhel Puri DIY</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">Serves 6-8</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Schezwan Vada Pav</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Avocado Papdi Chaat DIY</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">20 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Mexican Style Golgappa</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">20 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Thai Curry Golgappa</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">20 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Mexican Papdi Chaat</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">20 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Ravioli with Banarasi Tamatar Chaat in Jars</strong></div><div class="menu-price" data-label="Price">₹2000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Taco Chaat</strong></div><div class="menu-price" data-label="Price">₹1600</div><div class="menu-detail" data-label="Details">8 shells</div></div>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <section class="menu-collection" data-category="indian-apps" data-reveal>
+              <div class="menu-collection-head glass-card">
+                <div>
+                  <p class="eyebrow">Appetizers Menu</p>
+                  <h2 class="menu-collection-title">Indian starters, tandoori sharing, and kebab-led comfort bites.</h2>
+                </div>
+                <div>
+                  <span class="menu-collection-badge">24 Indian appetizer choices</span>
+                  <p class="menu-collection-copy">
+                    This section moves from quick vegetarian bites into platter-style grills and fuller kebab combinations that
+                    feel ideal for evening hosting and catered spreads.
+                  </p>
+                </div>
+              </div>
+
+              <div class="menu-stack">
+                <article class="menu-table-card glass-card" id="indian-appetizers">
+                  <div class="menu-table-head">
+                    <div>
+                      <span class="menu-category-label">Indian Appetizers</span>
+                      <h3>Vegetarian starters with a strong Indian comfort core</h3>
+                    </div>
+                    <p>Compact plates, sliders, puffs, chaat-led bites, and party-friendly appetizers in the exact order shared.</p>
+                  </div>
+                  <div class="menu-table">
+                    <div class="menu-table-row menu-table-row-head">
+                      <div>Item</div>
+                      <div>Price</div>
+                      <div>Details</div>
+                    </div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Mini Vada Pav</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Mini Dabeli</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Paneer Makhni Puffs with Mint Feta Mousse</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">10 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Choti Dal ki Kachori</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">10 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Chatpata Corn Ribs with Garlic Pepper Chutney</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">10 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Methi Malai Broccoli Vol-au-vents</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">10 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Dabeli Bruschetta DIY</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Mini Chaat Cornets DIY</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">12 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Crispy Lotus Stem DIY</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">Serves 4</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Stacked Mini Podi Idli with Coconut Chutney</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">10 skewers</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Vegetable Cutlet</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Paneer Paturi</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Truffle Galouti Sliders</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Achari Paneer Tacos</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Sweet Potato Triangle Samosa</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                  </div>
+                </article>
+
+                <article class="menu-table-card glass-card" id="tandoori-platter">
+                  <div class="menu-table-head">
+                    <div>
+                      <span class="menu-category-label">Tandoori Platter</span>
+                      <h3>A grilled platter made for sharing</h3>
+                    </div>
+                    <p>One larger-format selection for hosts who want a richer, more complete grilled spread.</p>
+                  </div>
+                  <div class="menu-table">
+                    <div class="menu-table-row menu-table-row-head">
+                      <div>Item</div>
+                      <div>Price</div>
+                      <div>Details</div>
+                    </div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Malai Broccoli, Paneer Tikka, Roasted Masala Potato, Spiced Mushroom, Chilli Pineapples, Roasted Tomato, Capsicum &amp; Onion</strong></div><div class="menu-price" data-label="Price">₹2400</div><div class="menu-detail" data-label="Details">Serves 6</div></div>
+                  </div>
+                </article>
+
+                <article class="menu-table-card glass-card" id="kababs-rang-tarang">
+                  <div class="menu-table-head">
+                    <div>
+                      <span class="menu-category-label">Kababs Rang Tarang</span>
+                      <h3>A full meal-style kebab spread</h3>
+                    </div>
+                    <p>Best for guests who want one substantial Indian sharing section instead of separate small bites.</p>
+                  </div>
+                  <div class="menu-table">
+                    <div class="menu-table-row menu-table-row-head">
+                      <div>Item</div>
+                      <div>Price</div>
+                      <div>Details</div>
+                    </div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Assorted Kababs with Ulte Tawa Paratha, Dal Makhni, Assorted Breads, Hari Chutney, Dahi ki Chutney &amp; Pyaaz</strong></div><div class="menu-price" data-label="Price">₹4000</div><div class="menu-detail" data-label="Details">Serves 4-6</div></div>
+                  </div>
+                </article>
+
+                <article class="menu-table-card glass-card" id="kababs">
+                  <div class="menu-table-head">
+                    <div>
+                      <span class="menu-category-label">Kababs</span>
+                      <h3>Individual kebab starters</h3>
+                    </div>
+                    <p>A compact selection of vegetarian kebab-style appetizers that pairs naturally with tandoori and Indian platters.</p>
+                  </div>
+                  <div class="menu-table">
+                    <div class="menu-table-row menu-table-row-head">
+                      <div>Item</div>
+                      <div>Price</div>
+                      <div>Details</div>
+                    </div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Rajma Galouti Kabab with Ulte Tawa Paratha</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Walnut Mushroom Tikki</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Paneer Tikka</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">8 skewers</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Bharwa Aloo</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Beetroot Peanut ke Kabab</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Veg Seekh Kabab</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 skewers</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Dahi Ke Kabab</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <section class="menu-collection" data-category="global-apps" data-reveal>
+              <div class="menu-collection-head glass-card">
+                <div>
+                  <p class="eyebrow">Global Appetizers</p>
+                  <h2 class="menu-collection-title">Mexican, Asian, bao, dimsum, sushi, and Italian small-plate comfort.</h2>
+                </div>
+                <div>
+                  <span class="menu-collection-badge">33 global appetizer choices</span>
+                  <p class="menu-collection-copy">
+                    This section adds more international hosting moods, from soft tacos and quesadillas to bao, sushi, spring
+                    rolls, crostinis, and warm cheesy bites.
+                  </p>
+                </div>
+              </div>
+
+              <div class="menu-stack">
+                <article class="menu-table-card glass-card" id="mexican">
+                  <div class="menu-table-head">
+                    <div>
+                      <span class="menu-category-label">Mexican</span>
+                      <h3>Crunchy, cheesy, and party-ready comfort</h3>
+                    </div>
+                    <p>A warmer, more playful section with tacos, quesadillas, empanadas, nachos, and churro-led flavor.</p>
+                  </div>
+                  <div class="menu-table">
+                    <div class="menu-table-row menu-table-row-head">
+                      <div>Item</div>
+                      <div>Price</div>
+                      <div>Details</div>
+                    </div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Fajita Bites</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">10 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Crispy Mini Tacos DIY</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Potato Pumpkin Empanadas</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Mini Blackbean Corn Cheddar Quesadillas</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Let's Nacho</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">Serves 4</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Herbed Churros with Spiced Queso</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">12 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Spicy Sweet Potato Avocado Soft Taco</strong></div><div class="menu-price" data-label="Price">₹1600</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Jackfruit Blackbean Corn Soft Taco</strong></div><div class="menu-price" data-label="Price">₹1600</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                  </div>
+                </article>
+
+                <article class="menu-table-card glass-card" id="asian">
+                  <div class="menu-table-head">
+                    <div>
+                      <span class="menu-category-label">Asian</span>
+                      <h3>Fresher starters with sauce-led heat and crunch</h3>
+                    </div>
+                    <p>Spring rolls, satay, summer rolls, edamame, and crispy vegetables for a lighter but still flavorful mix.</p>
+                  </div>
+                  <div class="menu-table">
+                    <div class="menu-table-row menu-table-row-head">
+                      <div>Item</div>
+                      <div>Price</div>
+                      <div>Details</div>
+                    </div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Vegetable Spring Rolls</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Chilli Garlic Edamame</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">Serves 4-6</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Vietnamese Summer Rolls</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">10 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Broccoli Tofu Satay with Peanut Sauce on Skewers</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Balsamic Glazed Cheese Stuffed Mushroom</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">12 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Honey Chilli Potato</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">Serves 4</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Stir Fried Crispy Lotus Stem</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">Serves 4</div></div>
+                  </div>
+                </article>
+
+                <article class="menu-table-card glass-card" id="sushi-dimsums-bao">
+                  <div class="menu-table-head">
+                    <div>
+                      <span class="menu-category-label">Sushi | Dimsums | Bao</span>
+                      <h3>Steamed, rolled, and soft-bun favorites</h3>
+                    </div>
+                    <p>A more delicate section that adds refined texture and visual balance to the broader appetizer menu.</p>
+                  </div>
+                  <div class="menu-table">
+                    <div class="menu-table-row menu-table-row-head">
+                      <div>Item</div>
+                      <div>Price</div>
+                      <div>Details</div>
+                    </div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Classic Vegetable Momos</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">12 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Bokchoy Mushroom Dimsums</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">12 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Vegetable Waterchestnut Dimsums</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">12 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Creamcheese Corn Chives Dimsums</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">12 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Avocado &amp; Cucumber Cream Cheese Sushi</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Zucchini, Carrot, Pickle Sushi</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Tempura Sushi</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Sticky Mushroom Gua Bao</strong></div><div class="menu-price" data-label="Price">₹1600</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Hoisin Vegetable Bao</strong></div><div class="menu-price" data-label="Price">₹1600</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                  </div>
+                </article>
+
+                <article class="menu-table-card glass-card" id="italian">
+                  <div class="menu-table-head">
+                    <div>
+                      <span class="menu-category-label">Italian</span>
+                      <h3>Cheesy, herbed, and elegant small plates</h3>
+                    </div>
+                    <p>A warmer European-style finish with tarts, crostinis, puffs, rollups, and comfort-led baked bites.</p>
+                  </div>
+                  <div class="menu-table">
+                    <div class="menu-table-row menu-table-row-head">
+                      <div>Item</div>
+                      <div>Price</div>
+                      <div>Details</div>
+                    </div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Ricotta Walnut Stuffed Zucchini Rollups</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">12 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Spinach Mushroom Puffs</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">10 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Pesto Ricotta Caramelised Onion Puffs</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">10 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Mushroom &amp; Cheese Tarts</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">10 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Sundried Tomato Olive Tapenade Crostinis</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">10 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Baked Feta with Olives &amp; Crostinis</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Pizza Bites</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Aranchini Balls with Tomato Aioli</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">10 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Spaghetti Balls with Marinara Dip</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">8 pcs</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Herbed Baby Potatoes with Whipped Goat Cheese</strong></div><div class="menu-price" data-label="Price">₹1000</div><div class="menu-detail" data-label="Details">Serves 4-6</div></div>
+                    <div class="menu-table-row"><div class="menu-item"><strong>Parmesan Roasted Babycarrots &amp; Brussels with Pesto Dip</strong></div><div class="menu-price" data-label="Price">₹1200</div><div class="menu-detail" data-label="Details">Serves 4-6</div></div>
+                  </div>
+                </article>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section class="section dark-band">
+        <div class="page-shell">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">Ordering notes</p>
+            <h2 class="section-title">Important details guests and hosts usually want upfront.</h2>
+          </div>
+
+          <div class="card-grid card-grid-three">
+            <article class="policy-card dark-card" data-reveal>
+              <h3>Advance notice</h3>
+              <p>Orders are best placed at least 24 hours in advance, and 48 hours ahead for festivals and weekends.</p>
+            </article>
+            <article class="policy-card dark-card" data-reveal>
+              <h3>Delivery range</h3>
+              <p>Delivery is available across Delhi NCR, with distance-based delivery charges applied when relevant.</p>
+            </article>
+            <article class="policy-card dark-card" data-reveal>
+              <h3>Dietary options</h3>
+              <p>No onion or no garlic requests can be accommodated, and allergy information should be shared in advance.</p>
+            </article>
+            <article class="policy-card dark-card" data-reveal>
+              <h3>Self pickup</h3>
+              <p>Self pickup is available for some orders, alongside standard delivery arrangements across the region.</p>
+            </article>
+            <article class="policy-card dark-card" data-reveal>
+              <h3>Dishware collection</h3>
+              <p>Platters, ceramics, terracotta, brass, and decor elements are collected back later as per convenience.</p>
+            </article>
+            <article class="policy-card dark-card" data-reveal>
+              <h3>Payment flow</h3>
+              <p>Current listed modes include Paytm, GPay, account transfer, and cash on delivery where applicable.</p>
+            </article>
+          </div>
+
+          <div class="button-row align-center" data-reveal>
+            <a class="button button-primary" href="book-event.html">Start a Booking Brief</a>
+            <a class="button button-secondary" href="https://thelemonbowl.in/ChaatMenu.pdf" target="_blank" rel="noreferrer">Open Official Chaat PDF</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-shell footer-shell">
+        <div>
+          <a class="brand brand-footer" href="index.html">
+            <img class="brand-mark" src="assets/the-lemon-bowl-logo.png" alt="The Lemon Bowl logo">
+          </a>
+        </div>
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="catering.html">Catering</a>
+          <a href="contact.html">Contact</a>
+          <a href="https://linktr.ee/the.lemonbowl" target="_blank" rel="noreferrer">Order Now</a>
+        </div>
+        <div class="footer-copy">
+          <p>Gurugram, Haryana &bull; Delivering across Delhi NCR</p>
+          <p>&copy; <span data-year></span> The Lemon Bowl concept website</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
